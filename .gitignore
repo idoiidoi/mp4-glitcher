@@ -1,0 +1,28 @@
+# 動画ファイル・大きいメディア
+*.mp4
+*.zip
+*.gif
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# グリッチ出力ディレクトリ
+glitched/
+glitched_reencoded/
+premiere_reencoded/
+videos/
+
+# 実験ディレクトリ（テスト結果含む）
+experiments/chroma_test/
+experiments/luma_test/
+
+# macOS
+.DS_Store
+.claude/
+
+# 一時ファイル
+*.yuv
+*.raw
+__pycache__/
+*.pyc
