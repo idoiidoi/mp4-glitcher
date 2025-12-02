@@ -2,7 +2,7 @@
 
 Binary-level MP4 glitch art tool for creating datamosh-style video effects.
 
-MP4ファイルをバイナリレベルで破壊してグリッチアートを生成するツール。
+MP4ファイルをバイナリレベルで破壊してグリッチを生成するツール。
 
 ## Features
 
